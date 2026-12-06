@@ -45,7 +45,7 @@ const Register = () => {
       })
 
       const timeoutPromise = new Promise((_, reject) =>
-        setTimeout(() => reject(new Error("Request timed out. Please try again.")), 4000)
+        setTimeout(() => reject(new Error("Request timed out. Please try again.")), 15000)
       )
 
       const { error } = await Promise.race([signUpPromise, timeoutPromise])
